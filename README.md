@@ -1,59 +1,48 @@
-I am Mohamed Hussein
+ Mohamed Hussein
 
-Computer and Communication Engineering student at Alexandria National University, Egypt (2023 to present). Recent CGPA: 3.9 / 4.0.
+**Computer and Communication Engineering Student | Embedded Systems, IoT and Software**
 
-Interested in computational science and experimental engineering, with hands-on work in embedded systems, IoT, digital circuit design and software development. Looking for opportunities in Germany.
+Alexandria National University, Egypt | CGPA 3.9 / 4.0
 
-## Education
+I am an engineering undergraduate interested in computational science and experimental engineering. My work covers embedded systems, IoT, digital circuit design and software development. I am looking for opportunities in Germany.
 
-**B.Sc. in Computer and Communication Engineering**
-Alexandria National University, Egypt (2023 to present)
-Relevant coursework: Programming, Digital Logic, Electronics, Mathematics, Machine Learning
+## Technical Stack
 
-## Technical Skills
+![Skills](https://skillicons.dev/icons?i=c,java,py,matlab,html,css,js,bootstrap,angular,git,github)
 
-| Area | Skills |
+| Area | Technologies |
 |---|---|
 | Programming | C, Java, Python, MATLAB |
-| Web development | HTML, CSS, JavaScript, Bootstrap, Angular |
-| Embedded systems and IoT | ESP microcontrollers, digital logic design with MSI ICs |
-| Networking and industrial control | CCNA training, SCADA fundamentals, PLC fundamentals |
-| Tools | Git and GitHub (basic) |
+| Web | HTML, CSS, JavaScript, Bootstrap, Angular |
+| Embedded and IoT | ESP microcontrollers, digital logic design with MSI ICs |
+| Networking and automation | CCNA, SCADA fundamentals, PLC fundamentals |
+| Tools | Git, GitHub (basic) |
 
 ## Projects
 
-### Embedded Systems, IoT and Control
+| Project | Area | Description | Technologies |
+|---|---|---|---|
+| Smart Water Tank Monitoring & Control System | Embedded / Control | Monitoring and control system for a water tank | Embedded systems |
+| Smart Room | IoT | Remote room lighting control from a mobile application | ESP microcontroller, mobile app |
+| Smart Garage | Digital design | Garage control circuit built only from MSI digital ICs, with no programmable device | Digital logic, MSI ICs |
+| Hexa Shop | Web | E-commerce web application | Web technologies |
+| Battle Arena Game | Software | Game built with object-oriented programming | Java |
+| Library Application | Software | Library management application | C |
+| Search Tree | Data structures | Tree-based search data structure | C |
 
-**Smart Water Tank Monitoring & Control System**
-A monitoring and control system for a water tank.
+## Education
 
-**Smart Room**
-Remote control of room lighting through a mobile application that sends commands to an ESP microcontroller.
+**B.Sc. in Computer and Communication Engineering**, Alexandria National University, Egypt (2023 to present)
 
-**Smart Garage**
-A garage control circuit designed and wired using only medium-scale integration (MSI) digital ICs, with no microcontroller or other programmable device.
-
-### Software Development
-
-**Hexa Shop (E-commerce)**
-An e-commerce web application.
-
-**Battle Arena Game**
-A game written in Java using object-oriented programming.
-
-**Library Application**
-A library application written in C.
-
-**Search Tree**
-A tree-based search data structure implemented in C.
+Coursework: Programming, Digital Logic, Electronics, Mathematics, Machine Learning
 
 ## Experience and Training
 
-- **Angular Front-End Web Developer Intern**, Digital Egypt Pioneers Program (DEPI), Ministry of Communications and Information Technology (11/2024 to 05/2025). Six-month program in front-end development.
+- **Angular Front-End Web Developer Intern**, Digital Egypt Pioneers Program (DEPI), Ministry of Communications and Information Technology (11/2024 to 05/2025)
 - **CCNA Training Course**, Engovation, accredited by the Egyptian Engineers Syndicate (07/2026 to 09/2026)
 - **Fundamentals of PLC**, Egyptian Engineers Syndicate (09/2025 to 10/2025)
 - **Fundamentals of SCADA**, Egyptian Engineers Syndicate (09/2025)
-- **African Middle Eastern Leadership Project (AMEL)**, AMEL Institute, Washington, DC. Leadership training for young changemakers from Africa and the Middle East.
+- **African Middle Eastern Leadership Project (AMEL)**, AMEL Institute, Washington, DC
 
 ## Volunteering
 
@@ -63,4 +52,4 @@ A tree-based search data structure implemented in C.
 
 ## Languages
 
-Arabic (native), English (C1), German (A1)
+Arabic (native) | English (C1) | German (A1)
