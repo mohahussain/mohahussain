@@ -1,4 +1,4 @@
-Hi, I'm Mohamed Hussein
+ Hi, I'm Mohamed Hussein
 
 Computer and Communication Engineering student at Alexandria National University, Egypt (2023 to present), with a recent CGPA of 3.9.
 
@@ -14,13 +14,30 @@ I work on embedded systems, IoT, digital circuit design and software development
 
 ## Projects
 
-- Smart Water Tank Monitoring & Control System
-- Smart Room
-- Smart Garage
-- Hexa Shop (E-commerce)
-- Battle Arena Game
-- Library Application
-- Search Tree
+### Embedded Systems, IoT and Digital Design
+
+**Smart Water Tank Monitoring & Control System**
+A system for monitoring and controlling a water tank.
+
+**Smart Room**
+Remote control of room lighting through a mobile application that sends commands to an ESP microcontroller.
+
+**Smart Garage**
+A garage control circuit designed and wired using only medium-scale integration (MSI) digital ICs. The control logic uses no microcontroller or other programmable device.
+
+### Software Development
+
+**Hexa Shop (E-commerce)**
+An e-commerce web application.
+
+**Battle Arena Game**
+A game written in Java using object-oriented programming.
+
+**Library Application**
+A library application written in C.
+
+**Search Tree**
+A tree-based search data structure implemented in C.
 
 ## Training
 
